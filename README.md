@@ -50,10 +50,6 @@ Feel free to contact me on any of the following platforms:
 *
   https://www.linkedin.com/in/ailton-rodrigo-59228a189/
 
-
-## Stats
-
-![Ailtinho-Filho's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ailtinho-Filho&show_icons=true&theme=radical)
 <div style="text-align: center;">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github.com/otaviossousa/otaviossousa/blob/output/github-snake-dark.svg" />
