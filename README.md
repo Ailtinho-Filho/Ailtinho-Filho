@@ -61,6 +61,3 @@ Feel free to contact me on any of the following platforms:
     <img alt="github-snake" src="https://github.com/otaviossousa/otaviossousa/blob/output/ocean.gif" />
   </picture>
 </div>
-## Trophies
-
-![Ailtinho-Filho's GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Ailtinho-Filho)
